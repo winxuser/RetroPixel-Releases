@@ -1,6 +1,6 @@
 # Release notes
 
-## v0.1.0 Alpha — planned first public release
+## v0.1.0 Alpha — first public prerelease
 
 ### Features
 
@@ -22,4 +22,4 @@
 - Link cable, integrated debugger, cheat UI, save states and gamepad mapping are not available yet.
 - Alpha builds may have compatibility bugs. Back up important saves.
 
-Release archives will be posted after packaging, distribution notices and final checks are complete.
+[Get the release archives and checksums](https://github.com/winxuser/RetroPixel-Releases/releases/tag/v0.1.0-alpha).

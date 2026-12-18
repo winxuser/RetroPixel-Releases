@@ -2,7 +2,7 @@
 
 RetroPixel is a free, closed-source modular handheld emulator developed by winxuser.
 
-**v0.1.0 Alpha is being prepared for release.** Public download files are not available yet.
+**[v0.1.0 Alpha is now available](https://github.com/winxuser/RetroPixel-Releases/releases/tag/v0.1.0-alpha).** This is an experimental prerelease.
 
 ## Supported systems
 
@@ -16,12 +16,14 @@ The emulator detects Game Boy and Game Boy Color cartridges automatically, with 
 
 ## Downloads
 
-Visit the [Releases page](https://github.com/winxuser/RetroPixel-Releases/releases) for official builds when they become available.
+Visit the [Releases page](https://github.com/winxuser/RetroPixel-Releases/releases) for official builds.
 
 | Platform | Package | Testing |
 | --- | --- | --- |
-| Windows x86-64 | Portable ZIP | Automated build, core and packaged-startup tests passed; gameplay testing pending |
-| Linux x86-64 | TAR.GZ (Arch/CachyOS) | Automated build and core tests passed; manually tested on CachyOS |
+| Windows x86-64 | [Portable ZIP](https://github.com/winxuser/RetroPixel-Releases/releases/download/v0.1.0-alpha/RetroPixel-0.1.0-alpha-windows-x86_64.zip) | Automated build, core and packaged-startup tests passed; gameplay testing pending |
+| Linux x86-64 | [TAR.GZ (Arch/CachyOS)](https://github.com/winxuser/RetroPixel-Releases/releases/download/v0.1.0-alpha/RetroPixel-0.1.0-alpha-linux-x86_64.tar.gz) | Automated build and core tests passed; manually tested on CachyOS |
+
+The [third-party source archive](https://github.com/winxuser/RetroPixel-Releases/releases/download/v0.1.0-alpha/RetroPixel-0.1.0-alpha-windows-third-party-sources.tar) is a separate optional download for the bundled libraries, not the proprietary RetroPixel frontend. [SHA-256 checksums](https://github.com/winxuser/RetroPixel-Releases/releases/download/v0.1.0-alpha/SHA256SUMS) are available for the release files.
 
 Read the [installation and controls guide](USER_GUIDE.md) and [alpha release notes](CHANGELOG.md).
 

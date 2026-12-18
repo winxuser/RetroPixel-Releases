@@ -6,11 +6,13 @@ RetroPixel's own frontend is closed-source. The following third-party software h
 - Qt — dynamically linked user interface toolkit, used under LGPLv3 for the LGPL-covered modules. See [Qt licensing](https://doc.qt.io/qt-6/licensing.html) and the included `licenses/LGPL-3.0-only.txt` and `licenses/GPL-3.0-only.txt`. Users may replace the LGPL-covered shared libraries with compatible modified versions and debug those modifications.
 - SDL3 — dynamically linked audio library. See the included `licenses/SDL3-LICENSE.txt` and the [SDL licence](https://github.com/libsdl-org/SDL/blob/main/LICENSE.txt).
 
-## Windows test build inventory
+## Windows release inventory and corresponding sources
 
 `bundled-runtime.tsv` records the package names, exact installed versions, package paths and SHA-256 hashes of shipped DLLs. `bundled-package-details.txt` records installed package metadata; `licenses/` contains available upstream notices from the build environment.
 
-The Windows archives are private test packages until the exact bundled components and their licensing terms are reviewed, mandatory notices are complete, and complete corresponding sources are made available as required. The inventory and upstream links alone do not complete these requirements.
+For v0.1.0 Alpha, the [third-party source archive](https://github.com/winxuser/RetroPixel-Releases/releases/download/v0.1.0-alpha/RetroPixel-0.1.0-alpha-windows-third-party-sources.tar) includes the collected corresponding source inputs for Qt, GLib, Graphite2, gettext, libiconv and the GCC runtimes, matching MSYS2 build recipes and patches, the pinned SameBoy source, component inventory and checksums. It is available separately, at no charge. The RetroPixel proprietary frontend is not included. The archive is not required to run RetroPixel.
+
+The package collector verified source-file checksums; upstream PGP signatures were not independently verified. See `licenses/LGPL-2.1-only.txt` for the LGPL 2.1 text.
 
 ## Linux test packages
 
