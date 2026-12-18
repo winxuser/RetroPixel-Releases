@@ -36,4 +36,4 @@ Please do not attach downloaded ROMs, copyrighted BIOS files, private saves or s
 
 The RetroPixel frontend is currently closed-source. This repository is for official releases, documentation and feedback; it does not contain the emulator's development source.
 
-RetroPixel includes independently licensed third-party components. Their respective licences and credits are provided with the distributed packages. Game Boy and Game Boy Color are trademarks of Nintendo; RetroPixel is an independent project and is not affiliated with Nintendo.
+Use of the proprietary application is covered by the [RetroPixel freeware terms](LICENSE.md). Independently licensed components retain their own terms; see [third-party notices](THIRD_PARTY.md). Game Boy and Game Boy Color are trademarks of Nintendo; RetroPixel is an independent project and is not affiliated with Nintendo.
