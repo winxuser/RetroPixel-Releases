@@ -1,0 +1,20 @@
+name: Feature request
+description: Suggest a new capability or improvement
+title: "[Feature]: "
+body:
+  - type: textarea
+    id: request
+    attributes:
+      label: What would you like added or improved?
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: How would this help you?
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional details or examples

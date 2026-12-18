@@ -1,0 +1,52 @@
+name: Bug report
+description: Report a reproducible RetroPixel problem
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: Do not upload commercial ROMs, private save files or personal information.
+  - type: input
+    id: version
+    attributes:
+      label: RetroPixel version
+      placeholder: v0.1.0 Alpha
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system and version
+      placeholder: Windows 11 or CachyOS
+    validations:
+      required: true
+  - type: dropdown
+    id: model
+    attributes:
+      label: Hardware model
+      options:
+        - Automatic
+        - Game Boy (DMG-B)
+        - Game Boy Pocket (MGB)
+        - Game Boy Color (CGB-E)
+        - Not applicable
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What happened?
+      description: Include the exact error message if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: List the steps and expected behaviour.
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional information
+      description: Optional game title, screenshots or non-sensitive logs.
