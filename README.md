@@ -1,6 +1,8 @@
 ![RetroPixel — modular handheld emulator](assets/retropixel-banner.png)
 
-RetroPixel is a free, closed-source modular handheld emulator developed by winxuser.
+# RetroPixel — Game Boy and Game Boy Color emulator for Windows and Linux
+
+RetroPixel is a free, closed-source desktop emulator developed by winxuser (Lost Horizons Labs). It runs Game Boy, Game Boy Pocket and Game Boy Color cartridge games on Windows and Linux using a modular C++ frontend and the SameBoy emulation core. RetroPixel is a software application, not a physical handheld console.
 
 **[v0.1.0 Alpha is now available](https://github.com/winxuser/RetroPixel-Releases/releases/tag/v0.1.0-alpha).** This is an experimental prerelease.
 
