@@ -1,4 +1,4 @@
-# RetroPixel
+![RetroPixel — modular handheld emulator](assets/retropixel-banner.png)
 
 RetroPixel is a free, closed-source modular handheld emulator developed by winxuser.
 
